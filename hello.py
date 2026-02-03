@@ -1,9 +1,8 @@
-VERSION = 2
-
 def main():
     print("Hello VSCode Git")
-    print(f"Version{VERSION}")
+    print("Version3")
 
 
 if __name__ == "__main__":
     main()
+    
